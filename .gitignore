@@ -1,0 +1,8 @@
+*.zip
+*.csv
+*.parquet
+*.sqlite*
+.env*
+__pycache__/
+upstox-check/nse/
+phase-1-requirements.md
