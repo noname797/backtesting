@@ -2,6 +2,7 @@
 
 Phase 2 examines historical identifiers, corporate actions, calendars and data permissions for NSE cash equities. The candidate window is 1 January 2015 through 23 September 2026. No strategy performance has been evaluated.
 
+- [Adjustment factors, listing checks and licensing](phase-2-adjustments-v11.md)
 - [Bhavcopy dataset specification and QA](phase-2-bhavcopy-v10.md)
 - [Corporate actions and permissions](phase-2-public-data-v9.md)
 - [Benchmark and security continuity checks](phase-2-public-data-v8.md)
